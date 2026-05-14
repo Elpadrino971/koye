@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AlexyaAI — Create an avatar</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="app.css" />
+</head>
+<body data-page="avatar">
+
+<div class="promo-bar" id="promoBar">
+  <div class="promo-inner">
+    <span class="promo-tag">🎁 LIMITED OFFER</span>
+    <span class="promo-text">FREE 2000 CREDITS</span>
+    <span class="promo-timer" id="promoTimer">103 : 06</span>
+  </div>
+  <button class="promo-close" id="promoClose" aria-label="Close">×</button>
+</div>
+
+<div class="app-shell">
+  <div id="sidebar-slot"></div>
+  <main class="app-main">
+    <h1>Define your avatar</h1>
+    <p class="lead">Choose a base for your avatar and make it bring it to life.</p>
+
+    <div class="avatar-layout">
+      <form class="avatar-form" onsubmit="event.preventDefault();">
+        <div>
+          <label class="field-label" for="avname">Avatar name</label>
+          <input id="avname" class="input" placeholder="Enter a name for your avatar" />
+        </div>
+
+        <div>
+          <label class="field-label">Photo</label>
+          <label class="dropzone" for="avphoto">
+            <div class="dropzone-ico">↑</div>
+            <div class="dropzone-title">Drag your photo here or click to select</div>
+            <div class="dropzone-hint">PNG, JPG up to 10MB</div>
+            <input id="avphoto" type="file" accept="image/png,image/jpeg" hidden />
+          </label>
+        </div>
+
+        <div>
+          <label class="field-label">History</label>
+          <div class="history-row">
+            <div class="history-cell">–</div>
+            <div class="history-cell">–</div>
+            <div class="history-cell">–</div>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" class="btn btn-dark" style="flex:1">Save</button>
+          <button type="submit" class="btn btn-blue" style="flex:1">Generate</button>
+        </div>
+      </form>
+
+      <div class="avatar-stage">
+        <div class="stage-mannequin"></div>
+        <div class="stage-tabs">
+          <button class="stage-tab active" data-tab="color">Hair color</button>
+          <button class="stage-tab" data-tab="style">Hair style</button>
+          <button class="stage-tab" data-tab="eyes">Eyes</button>
+          <button class="stage-tab" data-tab="saved">Saved</button>
+        </div>
+      </div>
+
+      <div class="style-panel">
+        <h3>Hair color</h3>
+        <div class="swatches">
+          <div class="swatch active"><div class="swatch-circle sw-same">=</div><div class="swatch-label">Same</div></div>
+          <div class="swatch"><div class="swatch-circle sw-blond"></div><div class="swatch-label">Blond</div></div>
+          <div class="swatch"><div class="swatch-circle sw-brown"></div><div class="swatch-label">Brown</div></div>
+          <div class="swatch"><div class="swatch-circle sw-black"></div><div class="swatch-label">Black</div></div>
+          <div class="swatch"><div class="swatch-circle sw-ginger"></div><div class="swatch-label">Ginger</div></div>
+          <div class="swatch"><div class="swatch-circle sw-add">+</div><div class="swatch-label">Autre</div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="app.js"></script>
+<script>
+  document.querySelectorAll('.stage-tab').forEach(t => t.addEventListener('click', () => {
+    document.querySelectorAll('.stage-tab').forEach(x => x.classList.remove('active'));
+    t.classList.add('active');
+  }));
+  document.querySelectorAll('.swatch').forEach(s => s.addEventListener('click', () => {
+    document.querySelectorAll('.swatch').forEach(x => x.classList.remove('active'));
+    s.classList.add('active');
+  }));
+</script>
+</body>
+</html>

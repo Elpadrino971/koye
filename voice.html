@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AlexyaAI — Voice</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="app.css" />
+</head>
+<body data-page="voice">
+
+<div class="promo-bar" id="promoBar">
+  <div class="promo-inner">
+    <span class="promo-tag">🎁 LIMITED OFFER</span>
+    <span class="promo-text">FREE 2000 CREDITS</span>
+    <span class="promo-timer" id="promoTimer">103 : 06</span>
+  </div>
+  <button class="promo-close" id="promoClose" aria-label="Close">×</button>
+</div>
+
+<div class="app-shell">
+  <div id="sidebar-slot"></div>
+  <main class="app-main">
+    <div class="tool-hero">
+      <h1>Voice</h1>
+      <p>Clone any voice or pick from our library of natural-sounding AI voices in 30+ languages.</p>
+      <div class="actions">
+        <a href="#" class="btn btn-white">✨ Clone a voice</a>
+      </div>
+    </div>
+
+    <div class="video-layout">
+      <form class="video-form" onsubmit="event.preventDefault();">
+        <div>
+          <label class="field-label" for="vtext">Text to synthesize</label>
+          <textarea id="vtext" class="input" placeholder="Type the text you want to hear…"></textarea>
+        </div>
+        <div>
+          <label class="field-label">Voice</label>
+          <select class="input">
+            <option>Aria — friendly, English (US)</option>
+            <option>Lila — warm, French (FR)</option>
+            <option>Marco — narrator, Italian</option>
+            <option>Kenji — calm, Japanese</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-blue" style="align-self:flex-start;">Generate voice</button>
+      </form>
+      <div class="video-output">
+        <div class="empty-state">
+          <div class="ico">🔊</div>
+          <h4>No clips yet</h4>
+          <p>Generated audio will appear here</p>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

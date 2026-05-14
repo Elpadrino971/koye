@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AlexyaAI — API Keys</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="app.css" />
+</head>
+<body data-page="api">
+
+<div class="promo-bar" id="promoBar">
+  <div class="promo-inner">
+    <span class="promo-tag">🎁 LIMITED OFFER</span>
+    <span class="promo-text">FREE 2000 CREDITS</span>
+    <span class="promo-timer" id="promoTimer">103 : 06</span>
+  </div>
+  <button class="promo-close" id="promoClose" aria-label="Close">×</button>
+</div>
+
+<div class="app-shell">
+  <div id="sidebar-slot"></div>
+  <main class="app-main">
+    <h1>API Keys</h1>
+    <p class="lead">Use your keys to integrate Alexya into your own apps and workflows. Treat them like passwords — never share them publicly.</p>
+
+    <div class="key-card">
+      <strong>Production key</strong>
+      <div class="key-row">
+        <code>sk_live_••••••••••••••••••••••••6f3a</code>
+        <button class="btn btn-dark" type="button">Reveal</button>
+        <button class="btn btn-outline" type="button">Copy</button>
+      </div>
+    </div>
+
+    <div class="key-card">
+      <strong>Test key</strong>
+      <div class="key-row">
+        <code>sk_test_••••••••••••••••••••••••0c11</code>
+        <button class="btn btn-dark" type="button">Reveal</button>
+        <button class="btn btn-outline" type="button">Copy</button>
+      </div>
+    </div>
+
+    <button class="btn btn-blue" style="margin-top:10px;">+ Create new key</button>
+
+    <h2 style="font-size:18px;margin:40px 0 14px;">Quickstart</h2>
+    <div class="key-card">
+      <div class="key-row" style="white-space:pre;display:block;line-height:1.6;">
+<code>curl -X POST https://api.alexya.ai/v1/avatars \
+  -H "Authorization: Bearer YOUR_KEY" \
+  -d '{"name":"Camille","photo_url":"…"}'</code>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

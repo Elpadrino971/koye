@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AlexyaAI — Image Studio</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="app.css" />
+</head>
+<body data-page="image">
+
+<div class="promo-bar" id="promoBar">
+  <div class="promo-inner">
+    <span class="promo-tag">🎁 LIMITED OFFER</span>
+    <span class="promo-text">FREE 2000 CREDITS</span>
+    <span class="promo-timer" id="promoTimer">103 : 06</span>
+  </div>
+  <button class="promo-close" id="promoClose" aria-label="Close">×</button>
+</div>
+
+<div class="app-shell">
+  <div id="sidebar-slot"></div>
+  <main class="app-main">
+    <div class="tool-hero">
+      <span class="badge-promo-inline">PROMO</span>
+      <h1>Image Studio</h1>
+      <p>Generate studio-quality images in any style and any aspect ratio. Photoreal, anime, 3D — your imagination is the limit.</p>
+      <div class="actions">
+        <a href="#" class="btn btn-white">✨ Start creating</a>
+        <a href="academy.html" class="btn btn-outline">Watch tutorial</a>
+      </div>
+    </div>
+
+    <h2 style="font-size:18px;margin-bottom:14px;">Preset styles</h2>
+    <div class="preset-grid">
+      <div class="preset" style="background:linear-gradient(160deg,#5a4030,#2a1a12);"><span class="label">Cinematic</span></div>
+      <div class="preset" style="background:linear-gradient(160deg,#6da3d1,#3d5a7a);"><span class="label">Lifestyle</span></div>
+      <div class="preset" style="background:linear-gradient(160deg,#d4b89a,#7a5c44);"><span class="label">Portrait</span></div>
+      <div class="preset" style="background:linear-gradient(160deg,#3a2c1f,#1a0f08);"><span class="label">Editorial</span></div>
+      <div class="preset" style="background:linear-gradient(160deg,#2a3a5a,#0a1020);"><span class="label">Night</span></div>
+      <div class="preset" style="background:linear-gradient(160deg,#a04a6a,#3a0a1a);"><span class="label">Fashion</span></div>
+      <div class="preset" style="background:linear-gradient(160deg,#4a8a4a,#0a2a0a);"><span class="label">Nature</span></div>
+      <div class="preset" style="background:linear-gradient(160deg,#888888,#1a1a1a);"><span class="label">Mono</span></div>
+    </div>
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AlexyaAI — Generate Video</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="app.css" />
+</head>
+<body data-page="video">
+
+<div class="promo-bar" id="promoBar">
+  <div class="promo-inner">
+    <span class="promo-tag">🎁 LIMITED OFFER</span>
+    <span class="promo-text">FREE 2000 CREDITS</span>
+    <span class="promo-timer" id="promoTimer">103 : 06</span>
+  </div>
+  <button class="promo-close" id="promoClose" aria-label="Close">×</button>
+</div>
+
+<div class="app-shell">
+  <div id="sidebar-slot"></div>
+  <main class="app-main">
+    <h1>Generate Video</h1>
+    <p class="lead">Describe the scene, drop a starting frame, choose a duration — and let Alexya animate.</p>
+
+    <div class="video-layout">
+      <form class="video-form" onsubmit="event.preventDefault();">
+        <div>
+          <label class="field-label" for="vprompt">Prompt</label>
+          <textarea id="vprompt" class="input" placeholder="Describe precisely what you want"></textarea>
+        </div>
+
+        <div>
+          <div class="frame-tab-row">
+            <button type="button" class="frame-tab active" data-tab="start">▦ Start</button>
+            <button type="button" class="frame-tab" data-tab="end">▦ End</button>
+          </div>
+          <div class="frames-row">
+            <label class="frame-drop">
+              <span class="ico">↑</span>
+              <strong>Start Frame (Required)</strong>
+              <span>PNG, JPG, WEBP up to 10MB</span>
+              <input type="file" hidden accept="image/*" />
+            </label>
+            <label class="frame-drop">
+              <span class="ico">↑</span>
+              <strong>End Frame (Optional)</strong>
+              <span>PNG, JPG, WEBP up to 10MB</span>
+              <input type="file" hidden accept="image/*" />
+            </label>
+          </div>
+        </div>
+
+        <div class="duration-row">
+          <button type="button" class="dur-btn active">5 seconds</button>
+          <button type="button" class="dur-btn">10 seconds</button>
+        </div>
+
+        <div class="video-bottom">
+          <select class="quality-select">
+            <option>Best Quality</option>
+            <option>Balanced</option>
+            <option>Fast</option>
+          </select>
+          <button type="submit" class="btn btn-blue">Select an image</button>
+        </div>
+      </form>
+
+      <div class="video-output">
+        <div class="empty-state">
+          <div class="ico">🖼️</div>
+          <h4>No creations found</h4>
+          <p>No generated video found</p>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="app.js"></script>
+<script>
+  document.querySelectorAll('.frame-tab').forEach(t => t.addEventListener('click', () => {
+    document.querySelectorAll('.frame-tab').forEach(x => x.classList.remove('active'));
+    t.classList.add('active');
+  }));
+  document.querySelectorAll('.dur-btn').forEach(t => t.addEventListener('click', () => {
+    document.querySelectorAll('.dur-btn').forEach(x => x.classList.remove('active'));
+    t.classList.add('active');
+  }));
+</script>
+</body>
+</html>

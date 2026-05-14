@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AlexyaAI — Lipsync</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="app.css" />
+</head>
+<body data-page="lipsync">
+
+<div class="promo-bar" id="promoBar">
+  <div class="promo-inner">
+    <span class="promo-tag">🎁 LIMITED OFFER</span>
+    <span class="promo-text">FREE 2000 CREDITS</span>
+    <span class="promo-timer" id="promoTimer">103 : 06</span>
+  </div>
+  <button class="promo-close" id="promoClose" aria-label="Close">×</button>
+</div>
+
+<div class="app-shell">
+  <div id="sidebar-slot"></div>
+  <main class="app-main">
+    <div class="tool-hero">
+      <h1>Lipsync</h1>
+      <p>Sync any voice to any face with perfectly accurate lip movements. Bring photos and avatars to life.</p>
+      <div class="actions">
+        <a href="#" class="btn btn-white">✨ Start lipsync</a>
+      </div>
+    </div>
+
+    <div class="video-layout">
+      <form class="video-form" onsubmit="event.preventDefault();">
+        <div>
+          <label class="field-label">Face</label>
+          <label class="frame-drop">
+            <span class="ico">↑</span>
+            <strong>Upload a face video or image</strong>
+            <span>MP4, MOV, PNG, JPG up to 50MB</span>
+            <input type="file" hidden accept="video/*,image/*" />
+          </label>
+        </div>
+        <div>
+          <label class="field-label">Voice</label>
+          <label class="frame-drop">
+            <span class="ico">↑</span>
+            <strong>Upload an audio file</strong>
+            <span>MP3, WAV up to 20MB</span>
+            <input type="file" hidden accept="audio/*" />
+          </label>
+        </div>
+        <button type="submit" class="btn btn-blue" style="align-self:flex-start;">Generate lipsync</button>
+      </form>
+      <div class="video-output">
+        <div class="empty-state">
+          <div class="ico">🎤</div>
+          <h4>No lipsync yet</h4>
+          <p>Your synced clips will appear here</p>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

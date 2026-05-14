@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AlexyaAI — Create ultra impactful visuals in seconds</title>
 <meta name="description" content="Alexya gives you a full AI studio to generate videos, visuals and viral trends — no team, no gear, no technical skills required." />
+<meta property="og:title" content="AlexyaAI — Create ultra impactful visuals in seconds" />
+<meta property="og:description" content="A full AI studio to generate videos, visuals and viral trends. No team, no gear, no technical skills required." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://alexya.ai/" />
+<meta property="og:image" content="assets/og.svg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -26,15 +33,18 @@
   <header class="site-header">
     <div class="container nav">
       <div class="nav-left">
-        <a href="#" class="brand">ALEXYA</a>
-        <nav class="nav-links" aria-label="Primary">
-          <a href="#pricing">Pricing</a>
-          <a href="#academy">Learn Academy</a>
+        <a href="index.html" class="brand">ALEXYA</a>
+        <nav class="nav-links" id="navLinks" aria-label="Primary">
+          <a href="pricing.html">Pricing</a>
+          <a href="academy.html">Learn Academy</a>
         </nav>
       </div>
-      <a href="#dashboard" class="btn btn-white">
+      <a href="dashboard.html" class="btn btn-white nav-cta-btn">
         Dashboard <span class="arrow">→</span>
       </a>
+      <button class="burger" id="burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
@@ -52,7 +62,7 @@
         Alexya gives you a full AI studio to generate videos, visuals and viral trends—no team,<br/>
         no gear, no technical skills required.
       </p>
-      <a href="#start" class="btn btn-white btn-lg">
+      <a href="dashboard.html" class="btn btn-white btn-lg">
         Get Started <span class="arrow">→</span>
       </a>
     </div>
@@ -101,7 +111,7 @@
           </div>
           <h3>Avatar</h3>
           <p>Build a unique AI avatar from a single photo. Customize hair, eyes and style.</p>
-          <a class="tool-link" href="#">Open Avatar →</a>
+          <a class="tool-link" href="generate-avatar.html">Open Avatar →</a>
         </article>
 
         <article class="tool-card">
@@ -111,7 +121,7 @@
           </div>
           <h3>Video</h3>
           <p>Generate cinematic videos from a prompt or a starting frame in seconds.</p>
-          <a class="tool-link" href="#">Open Video →</a>
+          <a class="tool-link" href="generate-video.html">Open Video →</a>
         </article>
 
         <article class="tool-card">
@@ -120,7 +130,7 @@
           </div>
           <h3>Seedance 2.0</h3>
           <p>The latest motion model for hyper-realistic dance and human movements.</p>
-          <a class="tool-link" href="#">Open Seedance →</a>
+          <a class="tool-link" href="seedance.html">Open Seedance →</a>
         </article>
 
         <article class="tool-card">
@@ -129,7 +139,7 @@
           </div>
           <h3>Image</h3>
           <p>Studio-quality images, any style, any aspect ratio, unlimited prompts.</p>
-          <a class="tool-link" href="#">Open Image →</a>
+          <a class="tool-link" href="image.html">Open Image →</a>
         </article>
 
         <article class="tool-card">
@@ -138,21 +148,21 @@
           </div>
           <h3>Motion</h3>
           <p>Animate any image. Bring portraits, products and characters to life.</p>
-          <a class="tool-link" href="#">Open Motion →</a>
+          <a class="tool-link" href="motion.html">Open Motion →</a>
         </article>
 
         <article class="tool-card">
           <div class="tool-thumb lipsync-thumb"></div>
           <h3>Lipsync</h3>
           <p>Sync any voice to any face with perfectly accurate lip movements.</p>
-          <a class="tool-link" href="#">Open Lipsync →</a>
+          <a class="tool-link" href="lipsync.html">Open Lipsync →</a>
         </article>
 
         <article class="tool-card">
           <div class="tool-thumb voice-thumb"></div>
           <h3>Voice</h3>
           <p>Clone or generate human-sounding voices in 30+ languages.</p>
-          <a class="tool-link" href="#">Open Voice →</a>
+          <a class="tool-link" href="voice.html">Open Voice →</a>
         </article>
 
         <article class="tool-card highlight">
@@ -161,7 +171,7 @@
           </div>
           <h3>Learn Academy</h3>
           <p>Free tutorials to master AI content creation, from beginner to expert.</p>
-          <a class="tool-link" href="#">Open Academy →</a>
+          <a class="tool-link" href="academy.html">Open Academy →</a>
         </article>
       </div>
     </div>
@@ -208,8 +218,8 @@
             transform your appearance. From photo to perfect avatar in minutes.
           </p>
           <div class="dash-actions">
-            <button class="btn btn-blue">✨ Try it</button>
-            <button class="btn btn-dark">👤 Create my own</button>
+            <a href="generate-avatar.html" class="btn btn-blue">✨ Try it</a>
+            <a href="generate-avatar.html" class="btn btn-dark">👤 Create my own</a>
           </div>
           <div class="dash-mannequin" aria-hidden="true"></div>
         </main>
@@ -274,7 +284,7 @@
     <div class="container cta-box">
       <h2>Ready to create what's next?</h2>
       <p>Join thousands of creators building viral content with Alexya.</p>
-      <a href="#start" class="btn btn-white btn-lg">Get Started <span class="arrow">→</span></a>
+      <a href="dashboard.html" class="btn btn-white btn-lg">Get Started <span class="arrow">→</span></a>
     </div>
   </section>
 
@@ -287,11 +297,11 @@
       </div>
       <div>
         <h4>Product</h4>
-        <ul><li><a href="#">Avatar</a></li><li><a href="#">Video</a></li><li><a href="#">Image</a></li><li><a href="#">Voice</a></li></ul>
+        <ul><li><a href="generate-avatar.html">Avatar</a></li><li><a href="generate-video.html">Video</a></li><li><a href="image.html">Image</a></li><li><a href="voice.html">Voice</a></li></ul>
       </div>
       <div>
         <h4>Company</h4>
-        <ul><li><a href="#">Pricing</a></li><li><a href="#">Academy</a></li><li><a href="#">Support</a></li><li><a href="#">API</a></li></ul>
+        <ul><li><a href="pricing.html">Pricing</a></li><li><a href="academy.html">Academy</a></li><li><a href="support.html">Support</a></li><li><a href="api-keys.html">API</a></li></ul>
       </div>
       <div>
         <h4>Legal</h4>
@@ -309,6 +319,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
