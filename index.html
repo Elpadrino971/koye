@@ -1,251 +1,218 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Alexya — Votre assistant IA tout-en-un</title>
-<meta name="description" content="Alexya est votre assistant IA tout-en-un : rédaction, images, code, voix. Une seule plateforme, tous les meilleurs modèles." />
+<title>AlexyaAI — Create ultra impactful visuals in seconds</title>
+<meta name="description" content="Alexya gives you a full AI studio to generate videos, visuals and viral trends — no team, no gear, no technical skills required." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="bg-blur" aria-hidden="true"></div>
+
+  <!-- ============== TOP PROMO BAR ============== -->
+  <div class="promo-bar" id="promoBar">
+    <div class="promo-inner">
+      <span class="promo-tag">🎁 LIMITED OFFER</span>
+      <span class="promo-text">FREE 2000 CREDITS</span>
+      <span class="promo-timer" id="promoTimer">103 : 06</span>
+    </div>
+    <button class="promo-close" id="promoClose" aria-label="Close">×</button>
+  </div>
 
   <!-- ============== HEADER ============== -->
   <header class="site-header">
     <div class="container nav">
-      <a class="brand" href="#">
-        <span class="brand-logo" aria-hidden="true">
-          <svg viewBox="0 0 40 40" width="32" height="32">
-            <defs>
-              <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#7c5cff"/>
-                <stop offset="100%" stop-color="#22d3ee"/>
-              </linearGradient>
-            </defs>
-            <path d="M20 3 L36 33 H4 Z" fill="url(#lg)"/>
-            <circle cx="20" cy="23" r="5" fill="#0b0b15"/>
-          </svg>
-        </span>
-        <span class="brand-name">Alexya</span>
-      </a>
-      <nav class="nav-links" aria-label="Principale">
-        <a href="#features">Fonctionnalités</a>
-        <a href="#tools">Outils</a>
-        <a href="#pricing">Tarifs</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <div class="nav-cta">
-        <a href="#login" class="btn btn-ghost">Connexion</a>
-        <a href="#start" class="btn btn-primary">Essayer gratuitement</a>
+      <div class="nav-left">
+        <a href="#" class="brand">ALEXYA</a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#pricing">Pricing</a>
+          <a href="#academy">Learn Academy</a>
+        </nav>
       </div>
-      <button class="burger" aria-label="Ouvrir le menu" id="burger">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="#dashboard" class="btn btn-white">
+        Dashboard <span class="arrow">→</span>
+      </a>
     </div>
   </header>
 
   <!-- ============== HERO ============== -->
   <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
     <div class="container hero-inner">
-      <span class="pill">
-        <span class="pill-dot"></span>
-        Nouveau · GPT-5, Claude 4.7 & Gemini 2.5
-      </span>
-      <h1 class="hero-title">
-        Votre assistant IA <span class="grad">tout-en-un</span>,<br/>
-        plus rapide. Plus puissant.
-      </h1>
+      <a href="#academy" class="hero-pill">
+        <span class="pill-new">NEW</span>
+        <span>Start mastering AI content.</span>
+        <span class="arrow-sm">→</span>
+      </a>
+      <h1 class="hero-title">Create ultra impactful visuals in seconds.</h1>
       <p class="hero-sub">
-        Rédigez, générez des images, créez du code, transcrivez votre voix —
-        accédez aux meilleurs modèles d'intelligence artificielle depuis une seule
-        plateforme française.
+        Alexya gives you a full AI studio to generate videos, visuals and viral trends—no team,<br/>
+        no gear, no technical skills required.
       </p>
-      <div class="hero-actions">
-        <a href="#start" class="btn btn-primary btn-lg">Commencer gratuitement →</a>
-        <a href="#demo" class="btn btn-outline btn-lg">Voir la démo</a>
-      </div>
-      <div class="hero-meta">
-        <div class="avatars">
-          <span></span><span></span><span></span><span></span>
-        </div>
-        <p><strong>+250 000</strong> utilisateurs nous font déjà confiance</p>
-      </div>
-
-      <!-- Mock product window -->
-      <div class="product-frame" aria-hidden="true">
-        <div class="frame-bar">
-          <span class="dot red"></span>
-          <span class="dot yellow"></span>
-          <span class="dot green"></span>
-          <span class="frame-title">alexya.ai — chat</span>
-        </div>
-        <div class="frame-body">
-          <aside class="frame-side">
-            <button class="side-new">+ Nouvelle conversation</button>
-            <ul class="side-list">
-              <li class="active">Plan marketing T3</li>
-              <li>Refonte landing page</li>
-              <li>Brief créatif visuel</li>
-              <li>Script vidéo YouTube</li>
-              <li>Analyse concurrentielle</li>
-            </ul>
-            <div class="side-foot">
-              <div class="avatar-sm"></div>
-              <div>
-                <div class="side-user">Camille D.</div>
-                <div class="side-plan">Plan Pro</div>
-              </div>
-            </div>
-          </aside>
-          <main class="frame-main">
-            <div class="msg user">
-              <p>Crée-moi un plan marketing pour le lancement d'une app mobile fitness.</p>
-            </div>
-            <div class="msg ai">
-              <div class="msg-head">
-                <span class="msg-badge">Alexya</span>
-                <span class="msg-model">GPT-5 · streaming</span>
-              </div>
-              <p>Voici une stratégie en 4 phases :</p>
-              <ol>
-                <li><strong>Pré-lancement</strong> — landing + liste d'attente, teasers Instagram/TikTok.</li>
-                <li><strong>Lancement</strong> — partenariats coachs, Product Hunt, presse spécialisée.</li>
-                <li><strong>Acquisition</strong> — Ads ciblées (Meta/TikTok), SEO articles « routines ».</li>
-                <li><strong>Rétention</strong> — challenges 30 jours, notifications intelligentes, programme parrainage.</li>
-              </ol>
-              <p>Souhaitez-vous que je détaille le budget recommandé ?</p>
-            </div>
-            <div class="composer">
-              <input type="text" placeholder="Écrivez un message à Alexya…" />
-              <button class="send" aria-label="Envoyer">
-                <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 11l18-8-8 18-2-8-8-2z" fill="currentColor"/></svg>
-              </button>
-            </div>
-          </main>
-        </div>
-      </div>
+      <a href="#start" class="btn btn-white btn-lg">
+        Get Started <span class="arrow">→</span>
+      </a>
     </div>
   </section>
 
-  <!-- ============== LOGOS ============== -->
-  <section class="logos">
+  <!-- ============== TAGLINE ============== -->
+  <section class="tagline">
+    <h2><span>One idea.</span> <span class="muted">Infinite possibilities.</span></h2>
+  </section>
+
+  <!-- ============== REALISTIC GALLERY ============== -->
+  <section class="realistic">
     <div class="container">
-      <p class="logos-title">Propulsé par les modèles les plus avancés</p>
-      <div class="logos-row">
-        <span>OpenAI</span><span>Anthropic</span><span>Google DeepMind</span>
-        <span>Mistral</span><span>Stability AI</span><span>ElevenLabs</span>
+      <h2 class="section-title">Create the most realistic content.</h2>
+      <p class="section-sub">Only the best tools to achieve your goals</p>
+    </div>
+    <div class="gallery">
+      <div class="gal-card" style="background-image:linear-gradient(135deg,#3a2c1f,#1a0f08);">
+        <div class="gal-overlay"><span class="gal-tag">Portrait</span></div>
+      </div>
+      <div class="gal-card" style="background-image:linear-gradient(135deg,#6da3d1,#3d5a7a);">
+        <div class="gal-overlay"><span class="gal-tag">Lifestyle</span></div>
+      </div>
+      <div class="gal-card" style="background-image:linear-gradient(135deg,#d4b89a,#7a5c44);">
+        <div class="gal-overlay"><span class="gal-tag">Selfie</span></div>
+      </div>
+      <div class="gal-card" style="background-image:linear-gradient(135deg,#9a8270,#4d3e30);">
+        <div class="gal-overlay"><span class="gal-tag">Editorial</span></div>
+      </div>
+      <div class="gal-card" style="background-image:linear-gradient(135deg,#5a4030,#2a1a12);">
+        <div class="gal-overlay"><span class="gal-tag">Studio</span></div>
       </div>
     </div>
   </section>
 
-  <!-- ============== FEATURES ============== -->
-  <section id="features" class="features">
+  <!-- ============== TOOLS GRID ============== -->
+  <section class="tools" id="tools">
     <div class="container">
-      <header class="section-head">
-        <span class="pill">Fonctionnalités</span>
-        <h2>Tout ce dont vous avez besoin, <span class="grad">au même endroit</span>.</h2>
-        <p>Une plateforme unique pour remplacer 10 abonnements. Chat, images, code, voix, recherche — vous décidez.</p>
-      </header>
+      <h2 class="section-title">A complete AI creative studio.</h2>
+      <p class="section-sub">Avatars, videos, voices, motion — everything in one place.</p>
 
-      <div class="feature-grid">
-        <article class="feature-card">
-          <div class="feature-ico ico-chat" aria-hidden="true">💬</div>
-          <h3>Chat multi-modèle</h3>
-          <p>Discutez avec GPT-5, Claude 4.7, Gemini 2.5 et Mistral Large — basculez d'un modèle à l'autre en un clic.</p>
+      <div class="tool-grid">
+        <article class="tool-card">
+          <div class="tool-thumb" style="background:linear-gradient(160deg,#1f1f1f,#0a0a0a);">
+            <div class="mannequin"></div>
+          </div>
+          <h3>Avatar</h3>
+          <p>Build a unique AI avatar from a single photo. Customize hair, eyes and style.</p>
+          <a class="tool-link" href="#">Open Avatar →</a>
         </article>
-        <article class="feature-card">
-          <div class="feature-ico ico-img" aria-hidden="true">🎨</div>
-          <h3>Génération d'images</h3>
-          <p>Créez des visuels haute définition avec Flux, Imagen 4 et Stable Diffusion. Prompts illimités, styles cohérents.</p>
+
+        <article class="tool-card">
+          <div class="tool-thumb video-thumb">
+            <span class="badge-promo">PROMO</span>
+            <div class="play-btn">▶</div>
+          </div>
+          <h3>Video</h3>
+          <p>Generate cinematic videos from a prompt or a starting frame in seconds.</p>
+          <a class="tool-link" href="#">Open Video →</a>
         </article>
-        <article class="feature-card">
-          <div class="feature-ico ico-code" aria-hidden="true">⌨️</div>
-          <h3>Code & développement</h3>
-          <p>Génération, debug et explication de code dans plus de 40 langages. Connexion GitHub et exécution sandbox.</p>
+
+        <article class="tool-card">
+          <div class="tool-thumb seedance-thumb">
+            <span class="seedance-num">2</span>
+          </div>
+          <h3>Seedance 2.0</h3>
+          <p>The latest motion model for hyper-realistic dance and human movements.</p>
+          <a class="tool-link" href="#">Open Seedance →</a>
         </article>
-        <article class="feature-card">
-          <div class="feature-ico ico-voice" aria-hidden="true">🎙️</div>
-          <h3>Voix & transcription</h3>
-          <p>Transcrivez, traduisez et synthétisez des voix naturelles dans plus de 30 langues, en temps réel.</p>
+
+        <article class="tool-card">
+          <div class="tool-thumb image-thumb">
+            <span class="badge-promo">PROMO</span>
+          </div>
+          <h3>Image</h3>
+          <p>Studio-quality images, any style, any aspect ratio, unlimited prompts.</p>
+          <a class="tool-link" href="#">Open Image →</a>
         </article>
-        <article class="feature-card">
-          <div class="feature-ico ico-doc" aria-hidden="true">📄</div>
-          <h3>Documents intelligents</h3>
-          <p>Importez PDF, Word, Excel — résumez, comparez, posez vos questions sur des centaines de pages instantanément.</p>
+
+        <article class="tool-card">
+          <div class="tool-thumb motion-thumb">
+            <span class="badge-promo">PROMO</span>
+          </div>
+          <h3>Motion</h3>
+          <p>Animate any image. Bring portraits, products and characters to life.</p>
+          <a class="tool-link" href="#">Open Motion →</a>
         </article>
-        <article class="feature-card">
-          <div class="feature-ico ico-web" aria-hidden="true">🌐</div>
-          <h3>Recherche web temps réel</h3>
-          <p>Réponses sourcées avec citations cliquables. Données fraîches, jamais périmées.</p>
+
+        <article class="tool-card">
+          <div class="tool-thumb lipsync-thumb"></div>
+          <h3>Lipsync</h3>
+          <p>Sync any voice to any face with perfectly accurate lip movements.</p>
+          <a class="tool-link" href="#">Open Lipsync →</a>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-thumb voice-thumb"></div>
+          <h3>Voice</h3>
+          <p>Clone or generate human-sounding voices in 30+ languages.</p>
+          <a class="tool-link" href="#">Open Voice →</a>
+        </article>
+
+        <article class="tool-card highlight">
+          <div class="tool-thumb academy-thumb">
+            <span class="badge-count">3</span>
+          </div>
+          <h3>Learn Academy</h3>
+          <p>Free tutorials to master AI content creation, from beginner to expert.</p>
+          <a class="tool-link" href="#">Open Academy →</a>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ============== TOOLS / SHOWCASE ============== -->
-  <section id="tools" class="showcase">
+  <!-- ============== DASHBOARD PREVIEW ============== -->
+  <section class="dashboard-preview">
     <div class="container">
-      <header class="section-head">
-        <span class="pill">Outils</span>
-        <h2>Des assistants spécialisés pour chaque métier</h2>
-        <p>Plus de 100 modèles d'assistants prêts à l'emploi — marketing, juridique, RH, support, e-commerce.</p>
-      </header>
-      <div class="showcase-grid">
-        <a class="tool" href="#"><span>📝</span> Rédacteur SEO</a>
-        <a class="tool" href="#"><span>📧</span> Auteur d'emails</a>
-        <a class="tool" href="#"><span>📊</span> Analyste data</a>
-        <a class="tool" href="#"><span>⚖️</span> Conseiller juridique</a>
-        <a class="tool" href="#"><span>🎬</span> Script vidéo</a>
-        <a class="tool" href="#"><span>📚</span> Tuteur scolaire</a>
-        <a class="tool" href="#"><span>🛒</span> Fiches produit</a>
-        <a class="tool" href="#"><span>🧠</span> Brainstorm</a>
-        <a class="tool" href="#"><span>🌍</span> Traducteur pro</a>
-        <a class="tool" href="#"><span>💼</span> Coach carrière</a>
-        <a class="tool" href="#"><span>📣</span> Posts réseaux</a>
-        <a class="tool" href="#"><span>🎯</span> Stratège pub</a>
-      </div>
-    </div>
-  </section>
+      <h2 class="section-title">An interface designed for creators.</h2>
+      <p class="section-sub">A clean dashboard to manage all your AI creations from one place.</p>
 
-  <!-- ============== STATS ============== -->
-  <section class="stats">
-    <div class="container stats-grid">
-      <div><strong>250k+</strong><span>Utilisateurs actifs</span></div>
-      <div><strong>50M+</strong><span>Messages générés</span></div>
-      <div><strong>30+</strong><span>Modèles disponibles</span></div>
-      <div><strong>4.9/5</strong><span>Note moyenne</span></div>
-    </div>
-  </section>
-
-  <!-- ============== TESTIMONIALS ============== -->
-  <section class="testimonials">
-    <div class="container">
-      <header class="section-head">
-        <span class="pill">Témoignages</span>
-        <h2>Ils ont adopté Alexya au quotidien</h2>
-      </header>
-      <div class="testi-grid">
-        <figure class="testi">
-          <blockquote>« Alexya a remplacé 5 outils dans mon agence. Le gain de temps est énorme, et tout est en français. »</blockquote>
-          <figcaption><span class="avatar-sm" style="background:linear-gradient(135deg,#ff7eb3,#ff758c)"></span>
-            <strong>Sarah L.</strong><em>Directrice marketing</em>
-          </figcaption>
-        </figure>
-        <figure class="testi">
-          <blockquote>« Le multi-modèle change tout : je choisis Claude pour rédiger, GPT pour coder, Gemini pour analyser. »</blockquote>
-          <figcaption><span class="avatar-sm" style="background:linear-gradient(135deg,#7c5cff,#22d3ee)"></span>
-            <strong>Thomas R.</strong><em>Développeur freelance</em>
-          </figcaption>
-        </figure>
-        <figure class="testi">
-          <blockquote>« Interface claire, prix très juste, support réactif. Je recommande à toute mon équipe. »</blockquote>
-          <figcaption><span class="avatar-sm" style="background:linear-gradient(135deg,#fbbf24,#f97316)"></span>
-            <strong>Lina M.</strong><em>Consultante RH</em>
-          </figcaption>
-        </figure>
+      <div class="dash-frame">
+        <aside class="dash-side">
+          <button class="credits-btn">+ 55 Credits</button>
+          <ul class="dash-menu">
+            <li><span class="ico">⏱</span> History</li>
+            <li><span class="ico">?</span> Support</li>
+            <li><span class="ico">🔑</span> API Keys</li>
+            <li><span class="ico">◎</span> Join Discord</li>
+          </ul>
+          <div class="dash-sep"></div>
+          <ul class="dash-menu">
+            <li class="active"><span class="ico">📘</span> Learn Academy <span class="m-badge">3</span></li>
+            <li><span class="ico">👤</span> Avatar</li>
+            <li><span class="ico">🎬</span> Video <span class="m-promo">PROMO</span></li>
+            <li><span class="ico">💃</span> Seedance 2.0</li>
+            <li><span class="ico">🖼️</span> Image <span class="m-promo">PROMO</span></li>
+            <li><span class="ico">🎭</span> Motion <span class="m-promo">PROMO</span></li>
+            <li><span class="ico">🎤</span> Lipsync</li>
+            <li><span class="ico">🔊</span> Voice</li>
+          </ul>
+          <div class="dash-user">
+            <span class="dash-avatar"></span>
+            <span class="dash-username">louisgusta…</span>
+            <span class="dash-logout">↗</span>
+          </div>
+        </aside>
+        <main class="dash-main">
+          <div class="dash-tag">● Build avatars with AI</div>
+          <h3 class="dash-title">AI Avatar Builder</h3>
+          <p class="dash-desc">
+            Create your unique avatar in just a few clicks. Upload a photo, customize your features
+            — hair, eyes, style — and get an avatar that truly looks like you. Keep your essence,
+            transform your appearance. From photo to perfect avatar in minutes.
+          </p>
+          <div class="dash-actions">
+            <button class="btn btn-blue">✨ Try it</button>
+            <button class="btn btn-dark">👤 Create my own</button>
+          </div>
+          <div class="dash-mannequin" aria-hidden="true"></div>
+        </main>
       </div>
     </div>
   </section>
@@ -253,87 +220,51 @@
   <!-- ============== PRICING ============== -->
   <section id="pricing" class="pricing">
     <div class="container">
-      <header class="section-head">
-        <span class="pill">Tarifs</span>
-        <h2>Des plans simples, sans surprise</h2>
-        <p>Commencez gratuitement. Passez au Pro quand vous êtes prêt. Annulable à tout moment.</p>
-      </header>
+      <h2 class="section-title">Simple pricing. Unlimited creativity.</h2>
+      <p class="section-sub">Start free. Upgrade when you're ready. Cancel anytime.</p>
 
       <div class="plans">
         <article class="plan">
-          <h3>Découverte</h3>
-          <p class="price"><span>0€</span><em>/mois</em></p>
-          <p class="plan-sub">Pour tester sans engagement.</p>
+          <h3>Starter</h3>
+          <p class="price"><span>$0</span><em>/mo</em></p>
+          <p class="plan-sub">Try Alexya at no cost.</p>
           <ul>
-            <li>✓ 20 messages / jour</li>
-            <li>✓ 3 images / jour</li>
-            <li>✓ Modèles standard</li>
-            <li>✓ Historique 7 jours</li>
+            <li>✓ 55 credits to start</li>
+            <li>✓ Avatar &amp; Image basic</li>
+            <li>✓ Standard quality</li>
+            <li>✓ Community support</li>
           </ul>
-          <a href="#start" class="btn btn-outline btn-block">Commencer</a>
+          <a href="#" class="btn btn-outline btn-block">Get started</a>
         </article>
 
         <article class="plan featured">
-          <span class="badge">Le plus populaire</span>
-          <h3>Pro</h3>
-          <p class="price"><span>19€</span><em>/mois</em></p>
-          <p class="plan-sub">Pour les professionnels et créateurs.</p>
+          <span class="featured-tag">Most popular</span>
+          <h3>Creator</h3>
+          <p class="price"><span>$29</span><em>/mo</em></p>
+          <p class="plan-sub">For creators and freelancers.</p>
           <ul>
-            <li>✓ Messages illimités</li>
-            <li>✓ Tous les modèles premium</li>
-            <li>✓ Génération d'images illimitée</li>
-            <li>✓ Voix & transcription</li>
-            <li>✓ Historique illimité</li>
-            <li>✓ Support prioritaire</li>
+            <li>✓ 2 000 credits / month</li>
+            <li>✓ All tools unlocked</li>
+            <li>✓ HD videos & images</li>
+            <li>✓ Voice cloning</li>
+            <li>✓ Priority generation</li>
           </ul>
-          <a href="#start" class="btn btn-primary btn-block">Passer en Pro →</a>
+          <a href="#" class="btn btn-white btn-block">Choose Creator</a>
         </article>
 
         <article class="plan">
-          <h3>Équipe</h3>
-          <p class="price"><span>49€</span><em>/utilisateur</em></p>
-          <p class="plan-sub">Collaboration & sécurité avancée.</p>
+          <h3>Studio</h3>
+          <p class="price"><span>$99</span><em>/mo</em></p>
+          <p class="plan-sub">For teams and agencies.</p>
           <ul>
-            <li>✓ Tout du plan Pro</li>
-            <li>✓ Espaces partagés</li>
-            <li>✓ SSO & contrôle d'accès</li>
-            <li>✓ API illimitée</li>
-            <li>✓ Account manager dédié</li>
+            <li>✓ 10 000 credits / month</li>
+            <li>✓ 4K rendering</li>
+            <li>✓ Team workspace</li>
+            <li>✓ API access</li>
+            <li>✓ Dedicated support</li>
           </ul>
-          <a href="#contact" class="btn btn-outline btn-block">Nous contacter</a>
+          <a href="#" class="btn btn-outline btn-block">Choose Studio</a>
         </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============== FAQ ============== -->
-  <section id="faq" class="faq">
-    <div class="container">
-      <header class="section-head">
-        <span class="pill">FAQ</span>
-        <h2>Questions fréquentes</h2>
-      </header>
-      <div class="faq-list">
-        <details>
-          <summary>Qu'est-ce qu'Alexya ?</summary>
-          <p>Alexya est une plateforme française qui regroupe les meilleurs modèles d'IA (GPT, Claude, Gemini, Mistral…) dans une seule interface simple et puissante.</p>
-        </details>
-        <details>
-          <summary>Mes données sont-elles protégées ?</summary>
-          <p>Oui. Vos données sont chiffrées, hébergées en Europe et jamais utilisées pour entraîner les modèles. Vous gardez le contrôle total.</p>
-        </details>
-        <details>
-          <summary>Puis-je annuler à tout moment ?</summary>
-          <p>Absolument. Aucun engagement : vous pouvez interrompre votre abonnement en un clic depuis votre espace.</p>
-        </details>
-        <details>
-          <summary>Y a-t-il une version gratuite ?</summary>
-          <p>Oui, notre plan Découverte permet de tester Alexya gratuitement, sans carte bancaire.</p>
-        </details>
-        <details>
-          <summary>Alexya est-il disponible en mobile ?</summary>
-          <p>Alexya fonctionne sur tous les navigateurs modernes et propose des applications iOS et Android.</p>
-        </details>
       </div>
     </div>
   </section>
@@ -341,9 +272,9 @@
   <!-- ============== CTA ============== -->
   <section class="cta">
     <div class="container cta-box">
-      <h2>Prêt à booster votre productivité ?</h2>
-      <p>Rejoignez les 250 000+ utilisateurs qui ont choisi Alexya. Essai gratuit, sans carte bancaire.</p>
-      <a href="#start" class="btn btn-primary btn-lg">Démarrer gratuitement →</a>
+      <h2>Ready to create what's next?</h2>
+      <p>Join thousands of creators building viral content with Alexya.</p>
+      <a href="#start" class="btn btn-white btn-lg">Get Started <span class="arrow">→</span></a>
     </div>
   </section>
 
@@ -351,41 +282,29 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <a class="brand" href="#">
-          <span class="brand-logo" aria-hidden="true">
-            <svg viewBox="0 0 40 40" width="28" height="28">
-              <path d="M20 3 L36 33 H4 Z" fill="url(#lg)"/>
-              <circle cx="20" cy="23" r="5" fill="#0b0b15"/>
-            </svg>
-          </span>
-          <span class="brand-name">Alexya</span>
-        </a>
-        <p class="footer-tag">L'assistant IA tout-en-un, fait en France.</p>
+        <a href="#" class="brand brand-foot">ALEXYA</a>
+        <p class="foot-tag">A full AI studio to create ultra impactful content.</p>
       </div>
       <div>
-        <h4>Produit</h4>
-        <ul><li><a href="#">Fonctionnalités</a></li><li><a href="#">Tarifs</a></li><li><a href="#">Outils</a></li><li><a href="#">Changelog</a></li></ul>
+        <h4>Product</h4>
+        <ul><li><a href="#">Avatar</a></li><li><a href="#">Video</a></li><li><a href="#">Image</a></li><li><a href="#">Voice</a></li></ul>
       </div>
       <div>
-        <h4>Ressources</h4>
-        <ul><li><a href="#">Blog</a></li><li><a href="#">Guides</a></li><li><a href="#">API</a></li><li><a href="#">Support</a></li></ul>
+        <h4>Company</h4>
+        <ul><li><a href="#">Pricing</a></li><li><a href="#">Academy</a></li><li><a href="#">Support</a></li><li><a href="#">API</a></li></ul>
       </div>
       <div>
-        <h4>Entreprise</h4>
-        <ul><li><a href="#">À propos</a></li><li><a href="#">Carrières</a></li><li><a href="#">Contact</a></li><li><a href="#">Presse</a></li></ul>
-      </div>
-      <div>
-        <h4>Légal</h4>
-        <ul><li><a href="#">CGU</a></li><li><a href="#">Confidentialité</a></li><li><a href="#">Cookies</a></li><li><a href="#">Mentions</a></li></ul>
+        <h4>Legal</h4>
+        <ul><li><a href="#">Terms</a></li><li><a href="#">Privacy</a></li><li><a href="#">Cookies</a></li></ul>
       </div>
     </div>
     <div class="container footer-bottom">
-      <span>© 2026 Alexya — Tous droits réservés.</span>
-      <div class="socials" aria-label="Réseaux sociaux">
+      <span>© 2026 AlexyaAI — All rights reserved.</span>
+      <div class="socials">
         <a href="#" aria-label="X">𝕏</a>
-        <a href="#" aria-label="LinkedIn">in</a>
         <a href="#" aria-label="Instagram">◎</a>
         <a href="#" aria-label="YouTube">▶</a>
+        <a href="#" aria-label="Discord">💬</a>
       </div>
     </div>
   </footer>
